@@ -4,6 +4,8 @@ A lightweight LLM input firewall that classifies prompts as safe or harmful usin
 
 **Topic:** LLM Guardrails (PS1) | **Track:** A — Pre-trained Models | 
 
+🚀 Live Deployment: https://smartguard-llm-firewall.streamlit.app/
+
 ---
 
 ## Quick Setup (< 5 Commands)
