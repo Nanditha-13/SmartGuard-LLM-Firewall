@@ -2,7 +2,7 @@
 
 A lightweight LLM input firewall that classifies prompts as safe or harmful using an ensemble of specialized pre-trained models, with structured red-team evaluation.
 
-**Topic:** LLM Guardrails (PS1) | **Track:** A — Pre-trained Models | **Author:** [Your Name]
+**Topic:** LLM Guardrails (PS1) | **Track:** A — Pre-trained Models | 
 
 ---
 
